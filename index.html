@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <body class="dark">
+
+  <!-- Barra de navegación -->
+  <header>
+    <nav>
+      <h1>Portafolio</h1>
+      <ul>
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#projects">Proyectos y Servicios</a></li>
+        <li><a href="#education">Formación</a></li>
+        <li><a href="#contact">Contacto</a></li> <!-- ✅ Nueva pestaña -->
+      </ul>
+      <button id="theme-toggle">🌙</button>
+    </nav>
+  </header>
+
+  <!-- Sección principal -->
+  <section id="home" class="hero">
+    <div class="content">
+      <img src="foto.jpg" alt="Foto personal" class="profile-pic">
+      <h2>Angel Emanuel Perez Romero ✅</h2>
+      <p><strong>Cybersecurity Analyst | Network Administrator</strong></p>
+    </div>
+  </section>
+
+  <!-- Sección de proyectos -->
+  <section id="projects">
+    <h2>Proyectos y Servicios</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <h3>CRUD EMPRESARIAL</h3>
+        <p>Website para capturar información de empleados y generar reportes</p>
+      </div>
+      <div class="card">
+        <h3>GESTO-BAND</h3>
+        <p>Automatización y monitoreo para bandas transportadores en PYMES</p>
+      </div>
+      <div class="card">
+        <h3>Instalación de AP y Modem</h3>
+        <p>Instalación y configuración de Modem y AP</p>
+      </div>
+      <div class="card">
+        <h4>Recuperación de Información</h4>
+        <p>Recuperación de información de PC o almacenamiento dañado</p>
+      </div>
+      <div class="card">
+        <h5>Configuración de PC</h5>
+        <p>Formateo | Testing | Drivers | Instalación de Software | Mantenimiento | Ensamblado</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de formación -->
+  <section id="education">
+    <h2>Formación Profesional</h2>
+    <ul>
+      <li>Licenciatura en Ingeniería en Sistemas Computacionales - TECNM Campus Pachuca</li>
+      <li>AWS Academy Cloud Foundations | Fundamentos de Python 1 by CISCO | Introducción a Ciberseguridad by CISCO.</li>
+    </ul>
+  </section>
+
+  <!-- Sección de contacto -->
+  <section id="contact">
+    <h2>Contacto</h2>
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Tu Nombre" required>
+      <input type="email" name="email" placeholder="Tu Correo" required>
+      <textarea name="message" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <!-- Botón de LinkedIn -->
+    <a href="https://www.linkedin.com/in/angel-emanuel-perez-romero-97b757305/" target="_blank" class="linkedin-btn">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" />
+      Conectar en LinkedIn
+    </a>
+
+  </section>
+
+
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Portafolio | by Emanuel Romero</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
